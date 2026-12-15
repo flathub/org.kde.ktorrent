@@ -117,6 +117,10 @@
                         "stable-only": true,
                         "url-template": "https://download.kde.org/stable/release-service/$version/src/ktorrent-$version.tar.xz"
                     }
+                },
+                {
+                    "type": "patch",
+                    "path": "936688b16a1b978ea16202ae540731c0ce1a3f0f.patch"
                 }
             ]
         }
